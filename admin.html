@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ARA Dental</title><link rel="stylesheet" href="style.css"><header class="top"><div class="brand"><img src="logo.jpg" alt="">ARA Dental</div><nav id="nav" hidden><button onclick="show('bk')">Bookings</button><button onclick="show('team')">Dentists</button><button onclick="show('pr')">Procedures</button><button onclick="show('set')">Settings</button><button id="out">Log out</button></nav></header>
+<main>
+<section id="login"><h2>Staff login</h2><form id="lf"><label>Password<input type="password" name="password" required></label><button class="go">Log in</button></form></section>
+<section id="bk" hidden><h2>Bookings</h2><p id="stats" class="np"></p><div class="row"><button id="csv">Download CSV</button><button id="word">Download Word</button><button onclick="print()">Save as PDF</button></div><div class="scroll" id="list"></div></section>
+<section id="team" hidden><h2>Dentists</h2><div id="dentists"></div><h3>Who is on duty</h3><p>With nothing saved for a date, all dentists show.</p><input type="date" id="dd"><div class="row" id="duty"></div><button class="go" id="sd">Save duty</button></section>
+<section id="pr" hidden><h2>Procedures</h2><div id="procedures"></div></section>
+<section id="set" hidden><h2>Change password</h2><form id="pf"><label>Current password<input type="password" name="old" required></label><label>New password<input type="password" name="new" minlength="8" required></label><button class="go">Save password</button></form></section>
+</main><script src="common.js"></script><script src="admin.js"></script>
